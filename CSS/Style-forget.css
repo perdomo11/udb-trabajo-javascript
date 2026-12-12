@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("../img/fondo.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.formulario {
+    width: 400px;
+    max-width: 90vw;
+    padding: 40px 30px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.55);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    animation: aparecer 0.6s ease-out both;
+}
+
+.formulario h3 {
+    color: #348339;
+    font-size: 1.3rem;
+    margin: 0 0 12px;
+    line-height: 1.4;
+}
+
+.formulario p {
+    color: #33533a;
+    margin: 0;
+    font-size: 0.95rem;
+}
